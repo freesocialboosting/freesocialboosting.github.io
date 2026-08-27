@@ -168,8 +168,64 @@
   * Pinterest
     * [Likes](https://followeran.com/en/free-pinterest-likes/)    
     * [Followers](https://followeran.com/en/free-pinterest-followers/)
+  * Instagram
+    * [Shares](https://followeran.com/en/free-instagram-shares/)
+    * [Saves](https://followeran.com/en/free-instagram-saves/)
+    * [Mentions](https://followeran.com/en/free-instagram-mentions/)
+    * [Comments](https://followeran.com/en/free-instagram-comments/)
+    * [Followers](https://followeran.com/en/free-instagram-followers/)
+    * [Likes](https://followeran.com/en/free-instagram-likes/)
+    * [Video Views](https://followeran.com/en/free-instagram-video-views/)
+    * [Story Views](https://followeran.com/en/free-instagram-story-views/)
+    * [IGTV Views](https://followeran.com/en/free-instagram-igtv-views/)
+  * Facebook
+    * [Views](https://followeran.com/en/free-facebook-views/)
+    * [Comments](https://followeran.com/en/free-facebook-comments/)
+    * [Reviews](https://followeran.com/en/free-facebook-reviews/)
+    * [Followers](https://followeran.com/en/free-facebook-followers/)
+    * [Reactions](https://followeran.com/en/free-facebook-reactions/)
+    * [Fans](https://followeran.com/en/free-facebook-fans/)
+    * [Likes](https://followeran.com/en/free-facebook-likes/)
+  * Twitch
+    * [Followers](https://followeran.com/en/free-twitch-followers/)
+    * [Views](https://followeran.com/en/free-twitch-views/)
+  * Tumblr
+    * [Likes](https://followeran.com/en/free-tumblr-likes/)
+    * [Followers](https://followeran.com/en/free-tumblr-followers/)
+  * Telegram
+    * [Group Members](https://followeran.com/en/free-telegram-group-members/)
+    * [Post Views](https://followeran.com/en/free-telegram-post-views/)
+    * [Channel Members](https://followeran.com/en/free-telegram-channel-members/)
+  * Youtube
+    * [Dislikes](https://followeran.com/en/free-youtube-dislikes/)
+    * [Watchtime](https://followeran.com/en/free-youtube-watchtime/)
+    * [Shares](https://followeran.com/en/free-youtube-shares/)
+    * [Likes](https://followeran.com/en/free-youtube-likes/)
+    * [Subscribers](https://followeran.com/en/free-youtube-subscribers/)
+    * [Views](https://followeran.com/en/free-youtube-views/)
+    * [Comments](https://followeran.com/en/free-youtube-comments/)
+  * Twitter/X
+    * [Followers](https://followeran.com/en/free-twitter-followers/)
+    * [Likes](https://followeran.com/en/free-twitter-likes/)
+    * [Views](https://followeran.com/en/free-twitter-views/)
+  * TikTok
+    * [Saves](https://followeran.com/en/free-tiktok-saves/)
+    * [Shares](https://followeran.com/en/free-tiktok-shares/)
+    * [Followers](https://followeran.com/en/free-tiktok-followers/)
+    * [Fans](https://followeran.com/en/free-tiktok-fans/)
+    * [Comments](https://followeran.com/en/free-tiktok-comments/)
+    * [Likes](https://followeran.com/en/free-tiktok-likes/)
+    * [Views](https://followeran.com/en/free-tiktok-views/)
+  * Spotify
+    * [Followers](https://followeran.com/en/free-spotify-followers/)
+    * [Streams](https://followeran.com/en/free-spotify-streams/)
+    * [Plays](https://followeran.com/en/free-spotify-plays/)
+  * Reddit
+    * [Upvotes](https://followeran.com/en/free-reddit-upvotes/)
+  * Discord
+    * [Members](https://followeran.com/en/free-discord-members/)
 
-    
+
 # 15. SosyalDigital
   * Instagram
     * [Followers](https://sosyaldigital.com/instagram-ucretsiz-takipci/)
