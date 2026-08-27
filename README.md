@@ -134,6 +134,40 @@
     * [Followers](https://leofame.com/free-instagram-followers)
     * [Likes](https://leofame.com/free-instagram-likes)
     * [Views](https://leofame.com/free-instagram-views)
+
+# 7. [TakipciArttirma](https://takipciarttirma.net/)
+  * Instagram
+    * [Likes](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+    * [Video Views](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+    * [Comment Likes](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+    * [Comment (Custom)](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+  * Instagram: Engagement & Discover  
+    * [Share](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+    * [Reach + Impressions + Profile visits](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+    * [Saves](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+  * Youtube
+    * [Video Likes](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+    * [Subscribers](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+  * Twitter/X
+    * [Likes](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)  
+    * [Followers](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+    * [Video Views](https://takipciarttirma.net/?aff=4s2uiqqmkdtt)
+
+# 9. [Isi Followers](https://isifollowers.com/)
+  * Instagram
+    * [Followers](https://isifollowers.com/followers-instagram-gratis)
+    * [Likes](https://isifollowers.com/likes-instagram-gratis)
+  * Tiktok  
+    * [Followers](https://isifollowers.com/followers-tiktok-gratis)
+    * [Likes](https://isifollowers.com/likes-tiktok-gratis)
+    * [views](https://isifollowers.com/views-tiktok-gratis)
+
+# 11. [Followeran](https://followeran.com/)  
+  * Quora
+    * [Followers](https://followeran.com/en/free-quora-followers/)
+  * Pinterest
+   * [Likes](https://followeran.com/en/free-pinterest-likes/)    
+   * [Followers](https://followeran.com/en/free-pinterest-followers/)
 # 15. SosyalDigital
   * Instagram
     * [Followers](https://sosyaldigital.com/instagram-ucretsiz-takipci/)
