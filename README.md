@@ -166,8 +166,10 @@
   * Quora
     * [Followers](https://followeran.com/en/free-quora-followers/)
   * Pinterest
-   * [Likes](https://followeran.com/en/free-pinterest-likes/)    
-   * [Followers](https://followeran.com/en/free-pinterest-followers/)
+    * [Likes](https://followeran.com/en/free-pinterest-likes/)    
+    * [Followers](https://followeran.com/en/free-pinterest-followers/)
+
+    
 # 15. SosyalDigital
   * Instagram
     * [Followers](https://sosyaldigital.com/instagram-ucretsiz-takipci/)
